@@ -1,3 +1,3 @@
 # Welcome to the SharedKanclPlaylist wiki!
 
-Debugging
+[Debugging](https://github.com/JanLesniak/SharedKanclPlaylist/wiki/Debugging/)
